@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Madhusmita Samal is a software developer with experience in PHP, Laravel, MySQL, web application development and application security.">
+<meta name="theme-color" content="#17243a">
+<title>Madhusmita Samal | Software Developer</title>
+<style>
+
+:root{--ink:#17243a;--muted:#627087;--blue:#2563eb;--blue-dark:#1d4ed8;--pale:#eff6ff;--line:#e4eaf2;--bg:#f7f9fc;--white:#fff;--shadow:0 16px 42px rgba(23,36,58,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+.brand{font-weight:850;letter-spacing:-.5px;font-size:1.08rem}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:22px;font-size:.92rem;color:#43516a}
+.navlinks a{padding:8px 0;transition:color .2s}.navlinks a:hover{color:var(--blue)}
+.hero{padding:92px 0 82px;background:radial-gradient(circle at 85% 20%,#dbeafe 0,transparent 32%),linear-gradient(130deg,#fff 42%,#edf4ff)}
+.hero-grid{display:grid;grid-template-columns:1.45fr .75fr;gap:52px;align-items:center}
+.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.7px;font-size:.76rem}
+h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.07;letter-spacing:-2.5px;margin:14px 0 18px}
+h1 span{color:var(--blue)}.lead{font-size:1.13rem;color:var(--muted);max-width:680px;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:750;border:1px solid var(--blue);background:var(--blue);color:#fff;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{background:var(--blue-dark);transform:translateY(-2px);box-shadow:0 9px 20px rgba(37,99,235,.18)}
+.btn.secondary{background:#fff;color:var(--blue)}.btn.secondary:hover{background:var(--pale)}
+.profile-card{background:rgba(255,255,255,.92);border:1px solid var(--line);padding:29px;border-radius:22px;box-shadow:var(--shadow)}
+.initials{width:78px;height:78px;border-radius:20px;background:linear-gradient(135deg,#dbeafe,#eff6ff);display:grid;place-items:center;color:var(--blue);font-size:1.75rem;font-weight:850;margin-bottom:19px}
+.profile-card strong{display:block;font-size:1.12rem}.profile-card p{margin:6px 0;color:var(--muted);font-size:.94rem}
+section{padding:76px 0}.section-head{margin-bottom:30px}.section-head small{color:var(--blue);font-weight:850;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,3vw,2.15rem);letter-spacing:-.8px;margin:5px 0 8px;line-height:1.2}.sub{color:var(--muted);margin:0;max-width:760px}
+.about-grid,.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:25px}
+.panel,.project,.skill-group,.timeline-item,.education{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 5px 20px rgba(23,36,58,.025)}
+.panel p{color:var(--muted);margin-top:0}.panel p:last-child{margin-bottom:0}
+.quickfacts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact{padding:16px;background:var(--pale);border:1px solid #e1edff;border-radius:12px}
+.fact b{display:block;color:var(--blue);font-size:1.04rem}.fact span{font-size:.84rem;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.skill-group{transition:transform .2s,box-shadow .2s}.skill-group:hover,.project:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.skill-group h3{margin:0 0 13px;font-size:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:#f1f5f9;color:#34445e;border:1px solid #e7edf4;border-radius:8px;padding:5px 10px;font-size:.84rem}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.project{transition:transform .2s,box-shadow .2s}
+.project h3{margin:0 0 8px;font-size:1.08rem}.project p{color:var(--muted);margin:0 0 13px;font-size:.94rem}
+.stack{font-size:.83rem;color:var(--blue);font-weight:800}
+.project-link{margin:14px 0 0!important;font-size:.88rem!important}.project-link a{color:var(--blue);font-weight:750}.project-link a:hover{text-decoration:underline;text-underline-offset:3px}
+.timeline{display:grid;gap:15px}
+.timeline-item{display:grid;grid-template-columns:190px 1fr;gap:20px}
+.date{color:var(--blue);font-weight:800}.timeline-item h3{margin:0;font-size:1.03rem}.timeline-item p{margin:5px 0 0;color:var(--muted)}
+.education h3{margin:0}.education p{margin:5px 0;color:var(--muted)}
+.contact{background:linear-gradient(125deg,#17243a,#203b63);color:#fff;border-radius:22px;padding:38px;box-shadow:var(--shadow)}
+.contact p{color:#d0d9e7}.contact a{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.contact a:hover{color:#bfdbfe}
+footer{padding:26px 0;color:var(--muted);font-size:.88rem;text-align:center}
+@media(max-width:800px){.hero-grid,.about-grid,.two-col{grid-template-columns:1fr}.hero-grid{gap:30px}.skills{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){nav{align-items:flex-start;flex-direction:column;padding:14px 0}.navlinks{display:flex;width:100%;overflow-x:auto;gap:18px;padding-bottom:5px;white-space:nowrap;font-size:.86rem}.hero{padding:58px 0}.skills,.projects{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:4px}section{padding:55px 0}.contact{padding:27px 22px}h1{letter-spacing:-1.5px}}
+@media print{header,.actions{display:none}.hero{padding:30px 0}.wrap{width:94%}section{padding:28px 0}body{background:#fff}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">Madhusmita<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Software Developer · Bhubaneswar, Odisha</div>
+<h1>Hi, I'm <span>Madhusmita Samal.</span></h1>
+<p class="lead">I build web applications and practical business solutions, with professional experience in PHP, Laravel, MySQL and application security improvements.</p>
+<div class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn secondary" href="Madhusmita_Samal_Resume.pdf" download>Download Resume</a></div>
+</div>
+<div class="profile-card"><div class="initials">MS</div><strong>PHP / Laravel Developer</strong><p>Web application development · Database-driven systems · Security remediation</p><hr style="border:0;border-top:1px solid #e4eaf2;margin:18px 0">
+<p><b>Location</b><br>Bhubaneswar, Odisha, India</p><p><b>Availability</b><br>Open to suitable opportunities</p></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><small>About me</small><h2>Practical development. Reliable solutions.</h2></div>
+<div class="about-grid"><div class="panel"><p>I am a Computer Science graduate and software developer with around 3+ years of professional experience across software development projects. My work has included PHP/Laravel applications, MySQL-backed systems, website administration and security remediation.</p><p>I enjoy understanding real business requirements and translating them into maintainable web solutions. I am also expanding my skills in Python, ReactJS and modern development workflows.</p></div>
+<div class="quickfacts"><div class="fact"><b>3+ years</b><span>Professional experience</span></div><div class="fact"><b>2020</b><span>B.Tech, Computer Science</span></div><div class="fact"><b>PHP · Laravel</b><span>Core development stack</span></div><div class="fact"><b>MySQL</b><span>Database development</span></div></div></div></div></section>
+<section id="skills" style="background:#fff"><div class="wrap"><div class="section-head"><small>Technical toolkit</small><h2>Skills & technologies</h2><p class="sub">Grouped by the tools and technologies used in my development work and ongoing learning.</p></div>
+<div class="skills">
+<div class="skill-group"><h3>Backend</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">REST APIs</span><span class="tag">Python </span><span class="tag">Django </span></div></div>
+<div class="skill-group"><h3>Frontend</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">AJAX</span><span class="tag">Bootstrap</span><span class="tag">ReactJS</span></div></div>
+<div class="skill-group"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">SQL</span></div></div>
+<div class="skill-group"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">Postman</span><span class="tag">MySQL Workbench</span><span class="tag">pgAdmin</span></div></div>
+<div class="skill-group"><h3>Web & Hosting</h3><div class="tags"><span class="tag">Apache</span><span class="tag">XAMPP</span><span class="tag">IIS</span><span class="tag">cPanel</span></div></div>
+<div class="skill-group"><h3>Application security</h3><div class="tags"><span class="tag">SQL Injection fixes</span><span class="tag">XSS mitigation</span><span class="tag">Secure uploads</span><span class="tag">Security headers</span><span class="tag">Session security</span></div></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><small>Selected work</small><h2>Projects & contributions</h2><p class="sub">A selection of development and maintenance work. Some project details are kept high-level where systems were client-owned or intranet-based.</p></div>
+<div class="projects">
+<article class="project"><h3>Bank Note Press – Information Kiosk</h3><p>Developed an intranet-based information kiosk for internal users. The application runs within the client network and is accessed through local IP/hostname, without depending on internet connectivity. Includes role-based access and document/media presentation.</p><div class="stack">PHP · Laravel · MySQL · Apache</div><p class="project-link"><a href="https://bnpdewas.spmcil.com/en/" target="_blank" rel="noopener">Visit organization website ↗</a></p></article>
+<article class="project"><h3>Odisha BSNL Website & Admin</h3><p>Developed & Maintain on a public-facing website and its administrative interface, supporting content management and website functionality.</p><div class="stack">PHP · MySQL · HTML · CSS · JavaScript</div><p class="project-link"><a href="https://odishabsnl.co.in/" target="_blank" rel="noopener">Visit project website ↗</a></p></article>
+<article class="project"><h3>CPCB CMS – Security Remediation</h3><p>Developed & maintenance and security improvements, including secure file uploads, session and cookie handling, CSRF protection, and HTTP security headers.</p><div class="stack">CMS Made Simple · PHP · Apache · MySQL · Web security</div><p class="project-link"><a href="https://cpcb.gov.in/" target="_blank" rel="noopener">Visit organization website ↗</a></p></article>
+<article class="project"><h3>UP Prathama – Api and Database Work</h3><p>Worked with SQL data for education-related application requirements, including data handling and database tasks.</p><div class="stack">SQL · Database development</div></article>
+<article class="project"><h3>State Institute for Development of Arts & Crafts </h3><p>Developed website project work and related development & Maintenance tasks.</p><div class="stack">PHP · Web technologies</div><p class="project-link"><a href="https://sidac.odisha.gov.in/en" target="_blank" rel="noopener">Visit organization website ↗</a></p></article>
+<article class="project"><h3>Odisha Legislative Assembly</h3><p>Contributed to website/application project work and related development tasks.</p><div class="stack">ASP.NET Core · SQL Server</div><p class="project-link"><a href="https://assembly.odisha.gov.in/" target="_blank" rel="noopener">Visit organization website ↗</a></p></article>
+<article class="project"><h3>Attendance & Incident Management</h3><p>Practice and project work focused on workflow-based applications, records, status tracking and CRUD operations.</p><div class="stack">PHP · Laravel · MySQL</div></article>
+</div></div></section>
+<section id="experience" style="background:#fff"><div class="wrap"><div class="section-head"><small>Career</small><h2>Professional experience</h2></div>
+<div class="timeline">
+<div class="timeline-item"><div class="date">May 2026 – Present</div><div><h3>Software Developer · Boostr Netwave Solutions [Part-time]</h3><p>Work on PHP/Laravel web application development and maintenance, database development, and security-related fixes.</p></div></div>
+<div class="timeline-item"><div class="date">Feb 2023 – Apr 2026</div><div><h3>Software Developer · Addsoft Technologies Limited</h3><p>Worked on web application development, database-driven systems, website/CMS work and application maintenance, including security-related fixes.</p></div></div>
+<div class="timeline-item"><div class="date">Jun 2022 – Dec 2022</div><div><h3>Junior Software Developer · Wayindia Software Solution</h3><p>Started professional software development work, contributing to web development tasks and application features.</p></div></div>
+</div></div></section>
+<section id="education"><div class="wrap"><div class="section-head"><small>Education</small><h2>Academic background</h2></div><div class="education"><h3>B.Tech – Computer Science &amp; Engineering</h3><p><strong>Synergy Institute of Technology</strong></p><p>Biju Patnaik University of Technology (BPUT), Odisha</p><p>Graduated in 2020</p></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div class="eyebrow" style="color:#93baff">Get in touch</div><h2>Let's discuss an opportunity.</h2><p>I am interested in suitable software development opportunities, particularly PHP/Laravel and related web application roles.</p>
+<p><b>Email:</b> <a href="mailto:samalmadhusmita05@gmail.com">samalmadhusmita05@gmail.com</a><br>
+<b>LinkedIn:</b> <a href="https://www.linkedin.com/in/madhusmita-samal-5a4817215" target="_blank" rel="noopener">linkedin.com/in/madhusmita-samal-5a4817215</a><br>
+<b>GitHub:</b> <a href="https://github.com/M9938" target="_blank" rel="noopener">github.com/M9938</a> </br>
+<b>Mobile:</b> 8908183856 </p>
+
+</main>
+<footer><div class="wrap">© 2026 Madhusmita Samal · Portfolio</div></footer>
+</body></html>
